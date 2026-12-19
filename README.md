@@ -1,21 +1,58 @@
-# 💫 About Me:
-## 🔭 I’m currently working on<br>Software Engineer at **IDLC Finance PLC.**<br><br>🌱 I’m currently learning<br>**System Design** and **Software Development Life Cycle (SDLC)**<br><br>👯 I’m looking to collaborate on<br>Open source projects (especially web and backend systems)<br><br>🤝 I’m looking for help with<br>Algorithms, problem solving, and advanced software architecture<br><br>💬 Ask me about<br>Web Development, React, .NET, System Design, and Backend Engineering<br><br>⚡ Fun fact<br>I enjoy solving complex problems and my goal is to become a world-class engineer and crack top tech companies like Google.<br><br>---<br><br>## 🛠️ Tech Stack<br><br>**Languages:**<br>C, C++, C#, JavaScript, TypeScript, Python, SQL<br><br>**Frontend:**<br>React.js, Redux, Tailwind CSS, Bootstrap<br><br>**Backend:**<br>.NET Core, Kafka, Redis<br><br>**Concepts:**<br>System Design, Software Engineering, SDLC, Problem Solving<br><br>---<br><br>## 📫 Contact Me<br><br>GitHub: https://github.com/rishadislam1<br>Email: [rishad.islam158@gmail.com](mailto:rishad.islam158@gmail.com)<br>WhatsApp: +8801610130433<br><br>---<br><br>## 🎯 Career Goal<br><br>To become a highly skilled Software Engineer, master system design, and work at top tech companies like Google.<br>
+# Hi, I'm Rishad Islam 👋
 
+**Software Engineer** focused on building reliable, scalable, and maintainable software solutions.
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/rishadislam01/) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/rishadislam67) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mdrishadislam) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rishad.islam158@gmail.com) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mdrishadislam)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rishad.islam158@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rishadislam1)
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Ant-Design](https://img.shields.io/badge/-AntDesign-%230170FE?style=for-the-badge&logo=ant-design&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=rishadislam1&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=rishadislam1&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=rishadislam1&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## About
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+- Software Engineer at **IDLC Finance PLC**
+- Interested in backend engineering, system design, and distributed systems
+- Continuously improving problem-solving and software architecture skills
+- Open to collaborating on impactful open-source projects
+
+## Technical Skills
+
+**Languages**
+
+`C` `C++` `C#` `JavaScript` `TypeScript` `Python` `SQL`
+
+**Frontend**
+
+`React` `Redux` `Next.js` `Tailwind CSS` `Bootstrap`
+
+**Backend**
+
+`.NET Core` `Node.js` `Express.js`
+
+**Data & Infrastructure**
+
+`Microsoft SQL Server` `MySQL` `MongoDB` `Redis` `RabbitMQ`
+
+**Tools & Platforms**
+
+`Git` `GitHub` `Docker` `AWS` `Vercel` `Netlify`
+
+## GitHub Activity
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rishadislam1&theme=transparent&hide_border=true&include_all_commits=true&count_private=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rishadislam1&theme=transparent&hide_border=true&layout=compact)
+
+</div>
+
+## Career Objective
+
+To grow into a highly skilled software engineer, deepen my expertise in system design and software architecture, and contribute to technology products used at scale.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=rishadislam1&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<div align="center">
+
+**Open to learning, collaboration, and meaningful engineering challenges.**
+
+</div>
